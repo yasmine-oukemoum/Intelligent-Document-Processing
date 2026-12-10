@@ -1,0 +1,62 @@
+{
+  "Invoice no:": "53553822",
+  "Date of issue:": "07/24/2012",
+  "Seller": {
+    "Name": "Lee-Brown",
+    "Address": "082 Christopher Club Apt. 771, Thomasberg, OH 42949",
+    "Tax Id": "926-74-9803",
+    "IBAN": "GB21NRBX59248288874823"
+  },
+  "Client": {
+    "Name": "Bass, Kelly and Barnes",
+    "Address": "54916 Diana Passage Apt. 658, East Steven, NV 32196",
+    "Tax Id": "935-94-0783"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "24\" Marble White Coffee Top Table Inlay Lapis Stone Furniture Indoor Decor W045",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "918,17",
+      "Net worth": "2 754,51",
+      "VAT [%]": "10%",
+      "Gross worth": "3 029,96"
+    },
+    {
+      "No.": "2.",
+      "Description": "6'x3' Marvelous Marble Living Room Table Top Inlay Scagliola Inlay Decor H602C",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "5 087,20",
+      "Net worth": "20 348,80",
+      "VAT [%]": "10%",
+      "Gross worth": "22 383,68"
+    },
+    {
+      "No.": "3.",
+      "Description": "12\" White Marble Coffee Table Top Lapis Turquoise Floral Inlay Home Decors W538",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "295,73",
+      "Net worth": "295,73",
+      "VAT [%]": "10%",
+      "Gross worth": "325,30"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "23 399,04",
+      "VAT": "2 339,90",
+      "Gross worth": "25 738,94"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 23 399,04",
+        "VAT": "$ 2 339,90",
+        "Gross worth": "$ 25 738,94"
+      }
+    }
+  ]
+}

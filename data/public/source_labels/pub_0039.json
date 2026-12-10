@@ -1,0 +1,72 @@
+{
+  "Invoice no:": "35593328",
+  "Date of issue:": "06/08/2011",
+  "Seller": {
+    "Name": "Cruz-Carter",
+    "Address": "11251 Braun Square, North Alejandro, UT 73496",
+    "Tax Id": "938-91-6436",
+    "IBAN": "GB42RIFK65000994976015"
+  },
+  "Client": {
+    "Name": "Alexander-Arias",
+    "Address": "63947 Erin Parkway Apt. 073, Guzmanshire, NY 08857",
+    "Tax Id": "942-92-5992"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "hp all in one desktop computer touch screen",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "205,00",
+      "Net worth": "820,00",
+      "VAT [%]": "10%",
+      "Gross worth": "902,00"
+    },
+    {
+      "No.": "2.",
+      "Description": "W5 Pro Mini Pocket PC Windows 10 Computer Stick Intel Z8350 Quad Core",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "119,00",
+      "Net worth": "357,00",
+      "VAT [%]": "10%",
+      "Gross worth": "392,70"
+    },
+    {
+      "No.": "3.",
+      "Description": "Gaming PC Desktop Computer HDMI RGB Intel i7 RTX 2060, HDD+SSD, Windows 10, Wifi",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "999,50",
+      "Net worth": "999,50",
+      "VAT [%]": "10%",
+      "Gross worth": "1 099,45"
+    },
+    {
+      "No.": "4.",
+      "Description": "Lenovo C20-00...all in one desktop computer ...with Wireless Mouse.....",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "277,64",
+      "Net worth": "555,28",
+      "VAT [%]": "10%",
+      "Gross worth": "610,81"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "2 731,78",
+      "VAT": "273,18",
+      "Gross worth": "3 004,96"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 2 731,78",
+        "VAT": "$ 273,18",
+        "Gross worth": "$ 3 004,96"
+      }
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "Invoice no:": "37060863",
+  "Date of issue:": "01/30/2021",
+  "Seller": {
+    "Name": "Floyd-Figueroa",
+    "Address": "8060 Bass Walks, Coleshire, OK 97999",
+    "Tax Id": "964-80-9962",
+    "IBAN": "GB79IBVF13930075179399"
+  },
+  "Client": {
+    "Name": "Torres and Sons",
+    "Address": "2696 Trevino Ridges, South Sara, MT 86708",
+    "Tax Id": "953-87-7430"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "VTech Game Console Bundle- Console, Art Studio, Games, 2 Controllers- TESTED!",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "219,99",
+      "Net worth": "439,98",
+      "VAT [%]": "10%",
+      "Gross worth": "483,98"
+    },
+    {
+      "No.": "2.",
+      "Description": "NEW Microsoft Xbox 360 Slim 4GB Black Console W/2 Games And Kinect Bundle +EXTRA",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "275,00",
+      "Net worth": "550,00",
+      "VAT [%]": "10%",
+      "Gross worth": "605,00"
+    },
+    {
+      "No.": "3.",
+      "Description": "Retro Arcade Game Console All In One 128G Raspberry PI 4 Model B 4GB Plug Play",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "149,99",
+      "Net worth": "149,99",
+      "VAT [%]": "10%",
+      "Gross worth": "164,99"
+    },
+    {
+      "No.": "4.",
+      "Description": "B451 Nintendo DSi console Pink Japan NDS x",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "9,99",
+      "Net worth": "39,96",
+      "VAT [%]": "10%",
+      "Gross worth": "43,96"
+    },
+    {
+      "No.": "5.",
+      "Description": "Nintendo Gameboy Pocket Console Clear Purple with Box MGB-001 Japan Tested 53",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "85,00",
+      "Net worth": "425,00",
+      "VAT [%]": "10%",
+      "Gross worth": "467,50"
+    },
+    {
+      "No.": "6.",
+      "Description": "sega cdx console with original power supply (laser info-read description)",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "194,00",
+      "Net worth": "194,00",
+      "VAT [%]": "10%",
+      "Gross worth": "213,40"
+    },
+    {
+      "No.": "7.",
+      "Description": "Nintendo Wii U WUP-101(02) 32GB Console - Black - US Model",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "40,00",
+      "Net worth": "40,00",
+      "VAT [%]": "10%",
+      "Gross worth": "44,00"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "1 838,93",
+      "VAT": "183,89",
+      "Gross worth": "2 022,82"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 1 838,93",
+        "VAT": "$ 183,89",
+        "Gross worth": "$ 2 022,82"
+      }
+    }
+  ]
+}

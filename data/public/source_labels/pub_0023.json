@@ -1,0 +1,52 @@
+{
+  "Invoice no:": "33102457",
+  "Date of issue:": "09/18/2018",
+  "Seller": {
+    "Name": "Harris LLC",
+    "Address": "19049 Norma Centers Apt. 108, Fieldsmouth, AZ 08845",
+    "Tax Id": "937-81-0462",
+    "IBAN": "GB42MQKW89908599665710"
+  },
+  "Client": {
+    "Name": "Pierce, Bush and Jones",
+    "Address": "Unit 0758 Box 0909, DPO AA 34990",
+    "Tax Id": "974-83-3645"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Blue Shiny Stone Floral Art Dinning Table Top Marble Kitchen Table Top 48 Inches",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "3 960,00",
+      "Net worth": "15 840,00",
+      "VAT [%]": "10%",
+      "Gross worth": "17 424,00"
+    },
+    {
+      "No.": "2.",
+      "Description": "12'' Marble Side Coffee Table Top Multi Stone Floral Inlay Occasional Decor W260",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "259,77",
+      "Net worth": "779,31",
+      "VAT [%]": "10%",
+      "Gross worth": "857,24"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "16 619,31",
+      "VAT": "1 661,93",
+      "Gross worth": "18 281,24"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 16 619,31",
+        "VAT": "$ 1 661,93",
+        "Gross worth": "$ 18 281,24"
+      }
+    }
+  ]
+}

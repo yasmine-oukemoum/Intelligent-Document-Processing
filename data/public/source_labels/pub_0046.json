@@ -1,0 +1,82 @@
+{
+  "Invoice no:": "76778037",
+  "Date of issue:": "03/15/2021",
+  "Seller": {
+    "Name": "Wilson-Todd",
+    "Address": "28306 Long Locks, Lake Josephfort, IL 41210",
+    "Tax Id": "962-88-2450",
+    "IBAN": "GB84DBNV37102667540169"
+  },
+  "Client": {
+    "Name": "Smith and Sons",
+    "Address": "Unit 7456 Box 8480, DPO AP 59910",
+    "Tax Id": "910-87-8964"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Florsheim kid's boys Lace Up Oxford Suede Dress Shoes Size 6M Solid Beige",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "29,99",
+      "Net worth": "119,96",
+      "VAT [%]": "10%",
+      "Gross worth": "131,96"
+    },
+    {
+      "No.": "2.",
+      "Description": "Youth Kids Boys New Balance Arishi v2 Grey/Red Athletic Running Shoes Size 6.5 M",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "26,99",
+      "Net worth": "26,99",
+      "VAT [%]": "10%",
+      "Gross worth": "29,69"
+    },
+    {
+      "No.": "3.",
+      "Description": "PUMA RS DREAMER SUPER MARIO 64 NINTENDO Little Kids US 2.5",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "125,00",
+      "Net worth": "500,00",
+      "VAT [%]": "10%",
+      "Gross worth": "550,00"
+    },
+    {
+      "No.": "4.",
+      "Description": "Kid's Unicorn Sunglasses Girls Rainbow Mythical Fashion Shades",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "9,95",
+      "Net worth": "19,90",
+      "VAT [%]": "10%",
+      "Gross worth": "21,89"
+    },
+    {
+      "No.": "5.",
+      "Description": "Beyblade Burst B-163 Superking Brave Valkyrie.Ev' 2A Top /Launcher /Grip Kid Toy",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "11,59",
+      "Net worth": "23,18",
+      "VAT [%]": "10%",
+      "Gross worth": "25,50"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "690,03",
+      "VAT": "69,00",
+      "Gross worth": "759,03"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 690,03",
+        "VAT": "$ 69,00",
+        "Gross worth": "$ 759,03"
+      }
+    }
+  ]
+}

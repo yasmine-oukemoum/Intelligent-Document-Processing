@@ -1,0 +1,82 @@
+{
+  "Invoice no:": "72128555",
+  "Date of issue:": "12/25/2013",
+  "Seller": {
+    "Name": "Obrien Group",
+    "Address": "6217 Boyd Ville Apt. 758\nRobbinsberg, AZ 54997",
+    "Tax Id": "905-82-5399",
+    "IBAN": "GB71QMAA96406297569205"
+  },
+  "Client": {
+    "Name": "Duncan-Davis",
+    "Address": "PSC 2324, Box 6632\nAPO AP 93827",
+    "Tax Id": "917-86-7656"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Fatawa Islamiyah (Islamic Verdicts) (8 Volume Set)",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "99,90",
+      "Net worth": "199,80",
+      "VAT [%]": "10%",
+      "Gross worth": "219,78"
+    },
+    {
+      "No.": "2.",
+      "Description": "Sasinowski M-Legacy Of Ra BOOK NEW",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "19,40",
+      "Net worth": "19,40",
+      "VAT [%]": "10%",
+      "Gross worth": "21,34"
+    },
+    {
+      "No.": "3.",
+      "Description": "Time Life Books: The Old West Series ~ Complete 26 Volumes + Master Index mn853",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "139,95",
+      "Net worth": "419,85",
+      "VAT [%]": "10%",
+      "Gross worth": "461,83"
+    },
+    {
+      "No.": "4.",
+      "Description": "Tumbling by Caela Carter",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "4,49",
+      "Net worth": "13,47",
+      "VAT [%]": "10%",
+      "Gross worth": "14,82"
+    },
+    {
+      "No.": "5.",
+      "Description": "How to Win Friends & Influence People",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "6,62",
+      "Net worth": "13,24",
+      "VAT [%]": "10%",
+      "Gross worth": "14,56"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "665,76",
+      "VAT": "66,58",
+      "Gross worth": "732,34"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 665,76",
+        "VAT": "$ 66,58",
+        "Gross worth": "$ 732,34"
+      }
+    }
+  ]
+}

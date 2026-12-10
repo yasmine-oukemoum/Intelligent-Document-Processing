@@ -1,0 +1,52 @@
+{
+  "Invoice no:": "99314100",
+  "Date of issue:": "06/25/2014",
+  "Seller": {
+    "Name": "Michael, Farrell and Lee",
+    "Address": "95360 Washington Inlet\nPort Sandraview, CT 01507",
+    "Tax Id": "993-76-1179",
+    "IBAN": "GB20WFQR49970703277369"
+  },
+  "Client": {
+    "Name": "Collins, Barrett and Schroeder",
+    "Address": "2314 Beard Via\nKellybury, GA 19687",
+    "Tax Id": "908-81-7850"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Real Madrid Inflatable Chair (SG16136)",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "43,95",
+      "Net worth": "219,75",
+      "VAT [%]": "10%",
+      "Gross worth": "241,73"
+    },
+    {
+      "No.": "2.",
+      "Description": "60 Inches Marble Dinning Table Top Inlay Work Lawn Table with Multi Color Stones",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "5 756,00",
+      "Net worth": "5 756,00",
+      "VAT [%]": "10%",
+      "Gross worth": "6 331,60"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "5 975,75",
+      "VAT": "597,58",
+      "Gross worth": "6 573,33"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 5 975,75",
+        "VAT": "$ 597,58",
+        "Gross worth": "$ 6 573,33"
+      }
+    }
+  ]
+}

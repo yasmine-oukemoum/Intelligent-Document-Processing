@@ -1,0 +1,62 @@
+{
+  "Invoice no:": "74980573",
+  "Date of issue:": "09/27/2015",
+  "Seller": {
+    "Name": "West Group",
+    "Address": "91959 Eric Pass, Wileyshire, SC 58295",
+    "Tax Id": "944-98-4907",
+    "IBAN": "GB02HMXX72577746298746"
+  },
+  "Client": {
+    "Name": "Zimmerman and Sons",
+    "Address": "2246 Landry Court, Murillomouth, AZ 66593",
+    "Tax Id": "901-84-6442"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Teva Hurricane 1019390 All Black Sandals with Hook and Loop Closure, Youth's 5",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "9,99",
+      "Net worth": "19,98",
+      "VAT [%]": "10%",
+      "Gross worth": "21,98"
+    },
+    {
+      "No.": "2.",
+      "Description": "Keen Waterproof Hiking Shoes Kids Boys Size 12 Brown Black Outdoor Sneakers",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "35,97",
+      "Net worth": "107,91",
+      "VAT [%]": "10%",
+      "Gross worth": "118,70"
+    },
+    {
+      "No.": "3.",
+      "Description": "KushyShoo Children Kid Rain Boot Shoes Rubber, Monkey, Size Youth 1",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "22,99",
+      "Net worth": "45,98",
+      "VAT [%]": "10%",
+      "Gross worth": "50,58"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "173,87",
+      "VAT": "17,39",
+      "Gross worth": "191,26"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 173,87",
+        "VAT": "$ 17,39",
+        "Gross worth": "$ 191,26"
+      }
+    }
+  ]
+}

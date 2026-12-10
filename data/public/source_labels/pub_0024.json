@@ -1,0 +1,42 @@
+{
+  "Invoice no:": "65028137",
+  "Date of issue:": "01/03/2014",
+  "Seller": {
+    "Name": "Johnson, Barrett and King",
+    "Address": "2008 Thomas Square, Sanchezmouth, AK 49318",
+    "Tax Id": "944-72-9866",
+    "IBAN": "GB10AMVD30795287137531"
+  },
+  "Client": {
+    "Name": "Townsend-Mitchell",
+    "Address": "0681 Thomas Field, Michaelshire, FL 64856",
+    "Tax Id": "988-84-2952"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Fast Dell Optiplex Windows 10 Desktop Computer Tower PC Core i3 3.1GHz 4GB 320GB",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "89,95",
+      "Net worth": "89,95",
+      "VAT [%]": "10%",
+      "Gross worth": "98,95"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "89,95",
+      "VAT": "9,00",
+      "Gross worth": "98,95"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 89,95",
+        "VAT": "$ 9,00",
+        "Gross worth": "$ 98,95"
+      }
+    }
+  ]
+}

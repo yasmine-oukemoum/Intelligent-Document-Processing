@@ -1,0 +1,62 @@
+{
+  "Invoice no:": "58379529",
+  "Date of issue:": "05/31/2011",
+  "Seller": {
+    "Name": "Dalton, Chambers and Howard",
+    "Address": "970 Robert Via Apt. 832, Daviston, UT 17011",
+    "Tax Id": "944-77-4530",
+    "IBAN": "GB03KMWL18203008008726"
+  },
+  "Client": {
+    "Name": "Tanner Inc",
+    "Address": "86727 Henderson Summit Suite 008, Port Davidland, ME 56702",
+    "Tax Id": "913-94-1721"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "AMD Custom Ryzen 5 Quad Core Gaming PC 4.2GHZ Computer 8GB 1TB AM4 DDR4 Vega 11",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "574,99",
+      "Net worth": "2 299,96",
+      "VAT [%]": "10%",
+      "Gross worth": "2 529,96"
+    },
+    {
+      "No.": "2.",
+      "Description": "W5 Pro Mini Pocket PC Windows 10 Computer Stick Intel Z8350 Quad Core",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "119,00",
+      "Net worth": "238,00",
+      "VAT [%]": "10%",
+      "Gross worth": "261,80"
+    },
+    {
+      "No.": "3.",
+      "Description": "Dell Desktop Computer□16GB 2TB HD OR 512GB SSD Quad Core i5□Windows 10 22\" LCD",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "129,95",
+      "Net worth": "129,95",
+      "VAT [%]": "10%",
+      "Gross worth": "142,94"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "2 667,91",
+      "VAT": "266,79",
+      "Gross worth": "2 934,70"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 2 667,91",
+        "VAT": "$ 266,79",
+        "Gross worth": "$ 2 934,70"
+      }
+    }
+  ]
+}

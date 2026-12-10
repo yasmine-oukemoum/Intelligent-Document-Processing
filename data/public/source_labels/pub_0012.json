@@ -1,0 +1,72 @@
+{
+  "Invoice no:": "13407985",
+  "Date of issue:": "11/22/2013",
+  "Seller": {
+    "Name": "Nicholson, Miller and Webster",
+    "Address": "USS Lee, FPO AE 74393",
+    "Tax Id": "962-88-9077",
+    "IBAN": "GB23TMKM50357047352524"
+  },
+  "Client": {
+    "Name": "Mccormick and Sons",
+    "Address": "22688 Ortiz Plaza, Meganfort, WA 91964",
+    "Tax Id": "997-95-5690"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Adult Kids Pokemon Pikachu Kigurumi Pajama Cosplay Christmas Costume Sleepwear",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "9,95",
+      "Net worth": "49,75",
+      "VAT [%]": "10%",
+      "Gross worth": "54,73"
+    },
+    {
+      "No.": "2.",
+      "Description": "Vintage 90s Sostanza Plus Size Dress 22W Floral Cottagecore",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "49,96",
+      "Net worth": "149,88",
+      "VAT [%]": "10%",
+      "Gross worth": "164,87"
+    },
+    {
+      "No.": "3.",
+      "Description": "balmain dress 36",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "1 550,00",
+      "Net worth": "4 650,00",
+      "VAT [%]": "10%",
+      "Gross worth": "5 115,00"
+    },
+    {
+      "No.": "4.",
+      "Description": "Lilly Pulitzer 8 Sunkissed with Glow Janice Shift Dress",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "56,89",
+      "Net worth": "113,78",
+      "VAT [%]": "10%",
+      "Gross worth": "125,16"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "4 963,41",
+      "VAT": "496,34",
+      "Gross worth": "5 459,75"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 4 963,41",
+        "VAT": "$ 496,34",
+        "Gross worth": "$ 5 459,75"
+      }
+    }
+  ]
+}

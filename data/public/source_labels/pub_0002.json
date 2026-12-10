@@ -1,0 +1,82 @@
+{
+  "Invoice no:": "12847181",
+  "Date of issue:": "03/03/2012",
+  "Seller": {
+    "Name": "Fitzpatrick and Sons",
+    "Address": "00480 Cook Cove\nSpencerport, UT 12036",
+    "Tax Id": "998-99-5253",
+    "IBAN": "GB92PBPQ73499358975916"
+  },
+  "Client": {
+    "Name": "Duncan PLC",
+    "Address": "Unit 8799 Box 0703\nDPO AP 81970",
+    "Tax Id": "911-82-7132"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "HP Desktop Computer PC \u0000 Core i5 16GB 2TB HD 256GB SSD 22\" LCD \u0000 Windows 10",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "139,95",
+      "Net worth": "559,80",
+      "VAT [%]": "10%",
+      "Gross worth": "615,78"
+    },
+    {
+      "No.": "2.",
+      "Description": "CUSTOM BUILT AMD RYZEN THREADRIPPER GAMING COMPUTER , 32 GB RAM,",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "1 400,00",
+      "Net worth": "4 200,00",
+      "VAT [%]": "10%",
+      "Gross worth": "4 620,00"
+    },
+    {
+      "No.": "3.",
+      "Description": "Fast Dell Optiplex Desktop PC Computer Dual Core 3.4Ghz 8GB 1TB Win 10 Pro WIFI",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "217,00",
+      "Net worth": "217,00",
+      "VAT [%]": "10%",
+      "Gross worth": "238,70"
+    },
+    {
+      "No.": "4.",
+      "Description": "Dell Optiplex 790 Computer i7 @ 3.40 Ghz Quad Core 250GB 4GB Working",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "159,99",
+      "Net worth": "479,97",
+      "VAT [%]": "10%",
+      "Gross worth": "527,97"
+    },
+    {
+      "No.": "5.",
+      "Description": "Vintage Microsolutions Pentium 133mhz Desktop Tower PC Windows 95 5.25 Floppy",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "390,00",
+      "Net worth": "780,00",
+      "VAT [%]": "10%",
+      "Gross worth": "858,00"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "6 236,77",
+      "VAT": "623,68",
+      "Gross worth": "6 860,45"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 6 236,77",
+        "VAT": "$ 623,68",
+        "Gross worth": "$ 6 860,45"
+      }
+    }
+  ]
+}

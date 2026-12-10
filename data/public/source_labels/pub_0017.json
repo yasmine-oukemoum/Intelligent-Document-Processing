@@ -1,0 +1,82 @@
+{
+  "Invoice no:": "98858130",
+  "Date of issue:": "01/28/2021",
+  "Seller": {
+    "Name": "Dominguez, Jackson and Steele",
+    "Address": "98309 Stephanie Stream, Michaelbury, RI 57219",
+    "Tax Id": "969-72-5121",
+    "IBAN": "GB21OJGQ49248059733020"
+  },
+  "Client": {
+    "Name": "Rodriguez, Hall and Tanner",
+    "Address": "PSC 6611, Box 2668, APO AP 07491",
+    "Tax Id": "941-88-5692"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Wine Glasses Set Of 4",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "6,00",
+      "Net worth": "12,00",
+      "VAT [%]": "10%",
+      "Gross worth": "13,20"
+    },
+    {
+      "No.": "2.",
+      "Description": "Uncork New York rolling vineryards Wine glass set of 2",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "5,99",
+      "Net worth": "29,95",
+      "VAT [%]": "10%",
+      "Gross worth": "32,95"
+    },
+    {
+      "No.": "3.",
+      "Description": "Anthropologie Gold Elegant Swan Decorative Metal Bottle Stopper Wine Saver",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "19,98",
+      "Net worth": "19,98",
+      "VAT [%]": "10%",
+      "Gross worth": "21,98"
+    },
+    {
+      "No.": "4.",
+      "Description": "Moonshine Still 8Gal/30L Water Alcohol Distiller Home Brew Wine Making Kit 3 Pot",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "89,99",
+      "Net worth": "269,97",
+      "VAT [%]": "10%",
+      "Gross worth": "296,97"
+    },
+    {
+      "No.": "5.",
+      "Description": "4 Tupperware Wine Stemless Cups Set Acrylic Plastic Shatter Proof Beverages New",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "34,99",
+      "Net worth": "69,98",
+      "VAT [%]": "10%",
+      "Gross worth": "76,98"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "401,88",
+      "VAT": "40,19",
+      "Gross worth": "442,07"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 401,88",
+        "VAT": "$ 40,19",
+        "Gross worth": "$ 442,07"
+      }
+    }
+  ]
+}

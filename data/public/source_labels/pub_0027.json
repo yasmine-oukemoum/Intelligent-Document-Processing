@@ -1,0 +1,72 @@
+{
+  "Invoice no:": "44848471",
+  "Date of issue:": "03/26/2021",
+  "Seller": {
+    "Name": "Proctor, Levy and Willis",
+    "Address": "2297 Jessica Locks Apt. 407, Jonside, LA 78714",
+    "Tax Id": "902-74-7536",
+    "IBAN": "GB89NZLM61247862676381"
+  },
+  "Client": {
+    "Name": "Roth, Morris and Schultz",
+    "Address": "623 Rebekah Causeway, Gregoryport, ND 69850",
+    "Tax Id": "913-71-7249"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Adidas Baseball Youth Cleats Spikes Kids Shoes Black White Size 12K",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "11,99",
+      "Net worth": "23,98",
+      "VAT [%]": "10%",
+      "Gross worth": "26,38"
+    },
+    {
+      "No.": "2.",
+      "Description": "PUMA RS DREAMER SUPER MARIO 64 NINTENDO Little Kids US 2.5",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "125,00",
+      "Net worth": "625,00",
+      "VAT [%]": "10%",
+      "Gross worth": "687,50"
+    },
+    {
+      "No.": "3.",
+      "Description": "Boys Black Dress Shoes",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "4,50",
+      "Net worth": "13,50",
+      "VAT [%]": "10%",
+      "Gross worth": "14,85"
+    },
+    {
+      "No.": "4.",
+      "Description": "NWT VANS BOYS/YOUTH SK8-HI MTE SNEAKERS/SHOES SIZE 13.BRAND NEW FOR 2020! WOW!",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "24,99",
+      "Net worth": "99,96",
+      "VAT [%]": "10%",
+      "Gross worth": "109,96"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "762,44",
+      "VAT": "76,24",
+      "Gross worth": "838,68"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 762,44",
+        "VAT": "$ 76,24",
+        "Gross worth": "$ 838,68"
+      }
+    }
+  ]
+}

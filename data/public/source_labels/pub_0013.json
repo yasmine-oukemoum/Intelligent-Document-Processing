@@ -1,0 +1,82 @@
+{
+  "Invoice no:": "57986024",
+  "Date of issue:": "10/17/2015",
+  "Seller": {
+    "Name": "Schmidt LLC",
+    "Address": "5107 Christina Orchard Apt. 670, West Conniemouth, MD 43698",
+    "Tax Id": "959-72-2889",
+    "IBAN": "GB02QDFL22211399552517"
+  },
+  "Client": {
+    "Name": "Allen PLC",
+    "Address": "157 Michaela Station, Mariafort, IL 29394",
+    "Tax Id": "907-74-8078"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Straw Dogs : Thoughts on Humans and Other Animals, Paperback by Gray, John, L...",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "13,99",
+      "Net worth": "69,95",
+      "VAT [%]": "10%",
+      "Gross worth": "76,95"
+    },
+    {
+      "No.": "2.",
+      "Description": "Quilts of Illusion",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "5,79",
+      "Net worth": "28,95",
+      "VAT [%]": "10%",
+      "Gross worth": "31,85"
+    },
+    {
+      "No.": "3.",
+      "Description": "Selected poetry of W H Auden",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "4,89",
+      "Net worth": "4,89",
+      "VAT [%]": "10%",
+      "Gross worth": "5,38"
+    },
+    {
+      "No.": "4.",
+      "Description": "In the Footsteps of the Russian Snowman (Paperback or Softback)",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "25,87",
+      "Net worth": "103,48",
+      "VAT [%]": "10%",
+      "Gross worth": "113,83"
+    },
+    {
+      "No.": "5.",
+      "Description": "Steam Yacht Varuna, Brand New, Free shipping in the US",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "8,45",
+      "Net worth": "8,45",
+      "VAT [%]": "10%",
+      "Gross worth": "9,29"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "215,72",
+      "VAT": "21,57",
+      "Gross worth": "237,29"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 215,72",
+        "VAT": "$ 21,57",
+        "Gross worth": "$ 237,29"
+      }
+    }
+  ]
+}

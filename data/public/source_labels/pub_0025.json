@@ -1,0 +1,42 @@
+{
+  "Invoice no:": "22083742",
+  "Date of issue:": "03/01/2014",
+  "Seller": {
+    "Name": "Smith, Schaefer and Gonzalez",
+    "Address": "Unit 1154 Box 8683, DPO AE 34629",
+    "Tax Id": "902-72-8574",
+    "IBAN": "GB62IACN00896958403438"
+  },
+  "Client": {
+    "Name": "Smith-Petersen",
+    "Address": "05025 Mary Fall, Mackside, OR 70036",
+    "Tax Id": "934-70-6847"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "YILONG 4'x6' All over Handmade Carpet Dining Room Hand Knotted Silk Rugs 082B",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "3 600,00",
+      "Net worth": "7 200,00",
+      "VAT [%]": "10%",
+      "Gross worth": "7 920,00"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "7 200,00",
+      "VAT": "720,00",
+      "Gross worth": "7 920,00"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 7 200,00",
+        "VAT": "$ 720,00",
+        "Gross worth": "$ 7 920,00"
+      }
+    }
+  ]
+}

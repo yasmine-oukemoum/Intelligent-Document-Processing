@@ -1,0 +1,102 @@
+{
+  "Invoice no:": "86736203",
+  "Date of issue:": "05/20/2013",
+  "Seller": {
+    "Name": "Potter-Gordon",
+    "Address": "5907 Donna Club, Robinsonside, DC 18710",
+    "Tax Id": "968-98-6433",
+    "IBAN": "GB04NPPR85049860720734"
+  },
+  "Client": {
+    "Name": "Salinas Ltd",
+    "Address": "3043 Peters Lights Suite 433, Greerton, NV 21983",
+    "Tax Id": "987-91-1452"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Cartoon Rabbit Printed Round Carpet Area Rug Children Play Tent Floor Mat Rug",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "177,08",
+      "Net worth": "354,16",
+      "VAT [%]": "10%",
+      "Gross worth": "389,58"
+    },
+    {
+      "No.": "2.",
+      "Description": "Muted Vegetable Dye Khootan Oriental Area Rug Hand-knotted Floral 8'x11' Carpet",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "2 015,64",
+      "Net worth": "8 062,56",
+      "VAT [%]": "10%",
+      "Gross worth": "8 868,82"
+    },
+    {
+      "No.": "3.",
+      "Description": "Abstract Living Room Carpet Home Decor Nordic Style Bedside Area Rug Floor Mats",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "24,01",
+      "Net worth": "120,05",
+      "VAT [%]": "10%",
+      "Gross worth": "132,06"
+    },
+    {
+      "No.": "4.",
+      "Description": "Yilong 8x10ft Hand knotted Wool Carpets Home Decor Modern Villa Area Rug P39",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "5 040,00",
+      "Net worth": "5 040,00",
+      "VAT [%]": "10%",
+      "Gross worth": "5 544,00"
+    },
+    {
+      "No.": "5.",
+      "Description": "Romantic Rose Flowers Area Rugs Kitchen Living Room Floor Mat Non-slip Carpets",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "13,37",
+      "Net worth": "13,37",
+      "VAT [%]": "10%",
+      "Gross worth": "14,71"
+    },
+    {
+      "No.": "6.",
+      "Description": "World Map Round Carpets Room Printed Area Rug Blue Floor Mat Bedroom Play Mat",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "83,78",
+      "Net worth": "418,90",
+      "VAT [%]": "10%",
+      "Gross worth": "460,79"
+    },
+    {
+      "No.": "7.",
+      "Description": "Xmas Christmas Rug Carpet Cartoon Bedroom Kids Play Mat Soft Flannel Area Rugs @",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "37,31",
+      "Net worth": "149,24",
+      "VAT [%]": "10%",
+      "Gross worth": "164,16"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "14 158,28",
+      "VAT": "1 415,83",
+      "Gross worth": "15 574,11"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 14 158,28",
+        "VAT": "$ 1 415,83",
+        "Gross worth": "$ 15 574,11"
+      }
+    }
+  ]
+}

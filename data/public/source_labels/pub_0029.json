@@ -1,0 +1,102 @@
+{
+  "Invoice no:": "54661411",
+  "Date of issue:": "07/29/2020",
+  "Seller": {
+    "Name": "Fitzgerald Group",
+    "Address": "65165 Mark Vista Suite 750, Kaylaberg, IA 50008",
+    "Tax Id": "928-97-0774",
+    "IBAN": "GB34CHOA94863267286764"
+  },
+  "Client": {
+    "Name": "Powell-Floyd",
+    "Address": "1956 Adams Island Apt. 000, Wheelerside, KY 77866",
+    "Tax Id": "913-98-4271"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Bohemia Style Round Morocco Area Rug Tassel Carpet Mat Floor Blanket Room Decor",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "46,89",
+      "Net worth": "140,67",
+      "VAT [%]": "10%",
+      "Gross worth": "154,74"
+    },
+    {
+      "No.": "2.",
+      "Description": "Color Skull Series Small Large Long Floor Carpet Area Rugs Various Size Soft Rug",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "36,30",
+      "Net worth": "108,90",
+      "VAT [%]": "10%",
+      "Gross worth": "119,79"
+    },
+    {
+      "No.": "3.",
+      "Description": "3D Swirl Print Optical Illusion Area Rug Carpet Floor Pad Non-slip Doormat Mats",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "11,96",
+      "Net worth": "11,96",
+      "VAT [%]": "10%",
+      "Gross worth": "13,16"
+    },
+    {
+      "No.": "4.",
+      "Description": "Rug Area Hand Knotted Wool Oriental Carpet Vintage Geometric Traditional Handmad",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "410,00",
+      "Net worth": "1 230,00",
+      "VAT [%]": "10%",
+      "Gross worth": "1 353,00"
+    },
+    {
+      "No.": "5.",
+      "Description": "YILONG 1.2x1.7' 300L Tree And Birds Handmade Silk Rug Carpet Tapestry LH691A",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "188,00",
+      "Net worth": "564,00",
+      "VAT [%]": "10%",
+      "Gross worth": "620,40"
+    },
+    {
+      "No.": "6.",
+      "Description": "Indian Green Red Color 2.6'x4' Carpet Hand Knotted Living Room Traditional Chobi",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "215,00",
+      "Net worth": "645,00",
+      "VAT [%]": "10%",
+      "Gross worth": "709,50"
+    },
+    {
+      "No.": "7.",
+      "Description": "Yilong 3'x5' Blue HandKnotted Silk Area Rug Antistatic Home Decor Carpet 975B",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "900,00",
+      "Net worth": "4 500,00",
+      "VAT [%]": "10%",
+      "Gross worth": "4 950,00"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "7 200,53",
+      "VAT": "720,05",
+      "Gross worth": "7 920,58"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 7 200,53",
+        "VAT": "$ 720,05",
+        "Gross worth": "$ 7 920,58"
+      }
+    }
+  ]
+}

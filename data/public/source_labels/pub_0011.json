@@ -1,0 +1,52 @@
+{
+  "Invoice no:": "68688408",
+  "Date of issue:": "03/20/2016",
+  "Seller": {
+    "Name": "Torres and Sons",
+    "Address": "4052 Brown Roads, Haysstad, NJ 06418",
+    "Tax Id": "953-84-2239",
+    "IBAN": "GB84XSNO58142814072766"
+  },
+  "Client": {
+    "Name": "Dennis, Levy and Bowen",
+    "Address": "523 Leslie Manors, Lake Colleenville, CT 12053",
+    "Tax Id": "904-82-9186"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Nike 747998-401 Team Hustle D7 Kids Blue Mid Top Basketball Shoes Size 4Y US",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "10,99",
+      "Net worth": "32,97",
+      "VAT [%]": "10%",
+      "Gross worth": "36,27"
+    },
+    {
+      "No.": "2.",
+      "Description": "Jordan Nike Kid Air 1 Retro High Black Gray Elephant Size 7Y 838850-013",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "50,00",
+      "Net worth": "50,00",
+      "VAT [%]": "10%",
+      "Gross worth": "55,00"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "82,97",
+      "VAT": "8,30",
+      "Gross worth": "91,27"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 82,97",
+        "VAT": "$ 8,30",
+        "Gross worth": "$ 91,27"
+      }
+    }
+  ]
+}

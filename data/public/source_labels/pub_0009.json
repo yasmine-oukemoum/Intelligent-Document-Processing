@@ -1,0 +1,52 @@
+{
+  "Invoice no:": "81978187",
+  "Date of issue:": "01/17/2013",
+  "Seller": {
+    "Name": "Padilla-Miller",
+    "Address": "53017 Lopez Locks\nAlecborough, OH 49620",
+    "Tax Id": "957-92-5322",
+    "IBAN": "GB91VPMR74805066714957"
+  },
+  "Client": {
+    "Name": "Johnson Ltd",
+    "Address": "86731 Ryan Throughway Suite 743\nWest Jason, CT 15849",
+    "Tax Id": "922-87-4664"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Wine Bottle Holder",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "10,75",
+      "Net worth": "53,75",
+      "VAT [%]": "10%",
+      "Gross worth": "59,13"
+    },
+    {
+      "No.": "2.",
+      "Description": "Cuisinart Stainless Steel Electric Wine Opener - CWO-25 - Brand New in the Box",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "19,90",
+      "Net worth": "59,70",
+      "VAT [%]": "10%",
+      "Gross worth": "65,67"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "113,45",
+      "VAT": "11,34",
+      "Gross worth": "124,79"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 113,45",
+        "VAT": "$ 11,34",
+        "Gross worth": "$ 124,79"
+      }
+    }
+  ]
+}

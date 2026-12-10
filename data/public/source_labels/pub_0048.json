@@ -1,0 +1,102 @@
+{
+  "Invoice no:": "96947403",
+  "Date of issue:": "10/09/2011",
+  "Seller": {
+    "Name": "Frazier-Rose",
+    "Address": "124 Martin Forks, East Chelsealand, HI 91917",
+    "Tax Id": "944-92-0144",
+    "IBAN": "GB67TUVG95262505800602"
+  },
+  "Client": {
+    "Name": "Cruz LLC",
+    "Address": "22989 Daniel Run, South Jennifer, LA 86324",
+    "Tax Id": "985-88-9141"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Lolita Happy Retirement Wine Glass 15 Ounce GLS11-5534H",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "8,00",
+      "Net worth": "16,00",
+      "VAT [%]": "10%",
+      "Gross worth": "17,60"
+    },
+    {
+      "No.": "2.",
+      "Description": "Wine Glass European Style Wine Glass Rack for Home Kitchen Bar Restaurant",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "31,79",
+      "Net worth": "127,16",
+      "VAT [%]": "10%",
+      "Gross worth": "139,88"
+    },
+    {
+      "No.": "3.",
+      "Description": "Libbey Classic White Wine Glasses, Set of 4 14 ounce Glass",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "18,74",
+      "Net worth": "37,48",
+      "VAT [%]": "10%",
+      "Gross worth": "41,23"
+    },
+    {
+      "No.": "4.",
+      "Description": "Cuisinart Stainless Steel Electric Wine Opener - CWO-25 - Brand New in the Box",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "19,90",
+      "Net worth": "99,50",
+      "VAT [%]": "10%",
+      "Gross worth": "109,45"
+    },
+    {
+      "No.": "5.",
+      "Description": "Double Lever Wine Corker Used In Good Shape",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "6,30",
+      "Net worth": "25,20",
+      "VAT [%]": "10%",
+      "Gross worth": "27,72"
+    },
+    {
+      "No.": "6.",
+      "Description": "Electric Automatic Wine Bottle Opener w/Foil Cutter Rechargeable Corkscre",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "6,28",
+      "Net worth": "6,28",
+      "VAT [%]": "10%",
+      "Gross worth": "6,91"
+    },
+    {
+      "No.": "7.",
+      "Description": "VTG 1970s MCM Brown Steel Tube Wall or Desk Mounted 12-Wine Rack Bottle Holder",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "34,00",
+      "Net worth": "170,00",
+      "VAT [%]": "10%",
+      "Gross worth": "187,00"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "481,62",
+      "VAT": "48,16",
+      "Gross worth": "529,78"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 481,62",
+        "VAT": "$ 48,16",
+        "Gross worth": "$ 529,78"
+      }
+    }
+  ]
+}

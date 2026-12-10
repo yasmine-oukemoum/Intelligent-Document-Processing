@@ -1,0 +1,102 @@
+{
+  "Invoice no:": "11580833",
+  "Date of issue:": "11/24/2019",
+  "Seller": {
+    "Name": "Wood, Simpson and Summers",
+    "Address": "7000 Graves Ville\nJuliastad, OH 02764",
+    "Tax Id": "968-86-1662",
+    "IBAN": "GB61VHVS67246807986062"
+  },
+  "Client": {
+    "Name": "Tapia LLC",
+    "Address": "53393 Peters Overpass\nBoothside, WY 76847",
+    "Tax Id": "979-96-3992"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Dell Optiplex SFF Desktop Computer Windows 10 4GB 160GB",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "89,99",
+      "Net worth": "89,99",
+      "VAT [%]": "10%",
+      "Gross worth": "98,99"
+    },
+    {
+      "No.": "2.",
+      "Description": "Dell Desktop Computer\u0000Intel Core 2 Duo 8GB 1TB HD\u0000Windows 10 PC 22\" LCD WiFi",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "69,95",
+      "Net worth": "209,85",
+      "VAT [%]": "10%",
+      "Gross worth": "230,84"
+    },
+    {
+      "No.": "3.",
+      "Description": "HP 6200 Pro Core i7 3.4GHz Quad Core 16GB 500GB Computer",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "256,68",
+      "Net worth": "1 283,40",
+      "VAT [%]": "10%",
+      "Gross worth": "1 411,74"
+    },
+    {
+      "No.": "4.",
+      "Description": "Vintage Microsolutions Pentium 133mhz Desktop Tower PC Windows 95 5.25 Floppy",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "390,00",
+      "Net worth": "1 170,00",
+      "VAT [%]": "10%",
+      "Gross worth": "1 287,00"
+    },
+    {
+      "No.": "5.",
+      "Description": "Dell OptiPlex 7060 SFF Computer, 8th Gen Core i5, 8GB DDR4, New 240GB SSD, DVD",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "202,50",
+      "Net worth": "810,00",
+      "VAT [%]": "10%",
+      "Gross worth": "891,00"
+    },
+    {
+      "No.": "6.",
+      "Description": "Custom Gaming PC Computer FX-6300 3.5GHz 8GB RAM 128GB SSD 1 TB HDD RX 580 4GB",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "449,99",
+      "Net worth": "449,99",
+      "VAT [%]": "10%",
+      "Gross worth": "494,99"
+    },
+    {
+      "No.": "7.",
+      "Description": "Custom Build HP Desktop Computer 16GB | 2TB | SSD | Windows 10 Windows 7 PC WiFi",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "329,00",
+      "Net worth": "658,00",
+      "VAT [%]": "10%",
+      "Gross worth": "723,80"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "4 671,23",
+      "VAT": "467,12",
+      "Gross worth": "5 138,35"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 4 671,23",
+        "VAT": "$ 467,12",
+        "Gross worth": "$ 5 138,35"
+      }
+    }
+  ]
+}

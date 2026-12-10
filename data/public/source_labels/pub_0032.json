@@ -1,0 +1,62 @@
+{
+  "Invoice no:": "10942693",
+  "Date of issue:": "06/13/2018",
+  "Seller": {
+    "Name": "Coleman Inc",
+    "Address": "706 Brady Fork, West Paulfort, NY 06654",
+    "Tax Id": "922-83-3513",
+    "IBAN": "GB76CSSR03453199859434"
+  },
+  "Client": {
+    "Name": "Lopez-Garcia",
+    "Address": "413 Snow Extensions, West Michealfort, ME 41012",
+    "Tax Id": "947-74-2259"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Yilong 2'x3' Traditional Handmade Silk Area Rugs Kid Friendly Floor Carpet 356B",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "1 200,00",
+      "Net worth": "1 200,00",
+      "VAT [%]": "10%",
+      "Gross worth": "1 320,00"
+    },
+    {
+      "No.": "2.",
+      "Description": "YILONG 4'x6' All over Handmade Carpet Dining Room Hand Knotted Silk Rugs 082B",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "3 600,00",
+      "Net worth": "18 000,00",
+      "VAT [%]": "10%",
+      "Gross worth": "19 800,00"
+    },
+    {
+      "No.": "3.",
+      "Description": "Watercolor Butterfly Carpets Kitchen Rug Anti Slip Mat Art Living Room Carpets",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "14,39",
+      "Net worth": "28,78",
+      "VAT [%]": "10%",
+      "Gross worth": "31,66"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "19 228,78",
+      "VAT": "1 922,88",
+      "Gross worth": "21 151,66"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 19 228,78",
+        "VAT": "$ 1 922,88",
+        "Gross worth": "$ 21 151,66"
+      }
+    }
+  ]
+}

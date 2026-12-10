@@ -1,0 +1,82 @@
+{
+  "Invoice no:": "69875170",
+  "Date of issue:": "07/18/2014",
+  "Seller": {
+    "Name": "Davis, Thomas and Larson",
+    "Address": "6943 Long Street Suite 644, East Jennifer, WV 57076",
+    "Tax Id": "984-82-1277",
+    "IBAN": "GB63MNKB15123766783579"
+  },
+  "Client": {
+    "Name": "Romero Inc",
+    "Address": "3498 Margaret Shores, Noahtown, WA 89768",
+    "Tax Id": "988-79-9604"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Antique Vintage style hand carved table *Unique*",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "13 000,00",
+      "Net worth": "65 000,00",
+      "VAT [%]": "10%",
+      "Gross worth": "71 500,00"
+    },
+    {
+      "No.": "2.",
+      "Description": "Floral two seater fabric sofa",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "199,00",
+      "Net worth": "398,00",
+      "VAT [%]": "10%",
+      "Gross worth": "437,80"
+    },
+    {
+      "No.": "3.",
+      "Description": "6'x3' White Marble Living Room Dining Table Top Marquetry Inlay Furniture H4743A",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "5 590,21",
+      "Net worth": "16 770,63",
+      "VAT [%]": "10%",
+      "Gross worth": "18 447,69"
+    },
+    {
+      "No.": "4.",
+      "Description": "6'x3' Black Marble Top Dining Table Scagliola Inlay Antique Arts Kitchen Decor",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "5 265,97",
+      "Net worth": "21 063,88",
+      "VAT [%]": "10%",
+      "Gross worth": "23 170,27"
+    },
+    {
+      "No.": "5.",
+      "Description": "7'x4' Buy Marble Dining Table With Black Top Marquetry Inlay Hallway Decor E944",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "14 721,08",
+      "Net worth": "73 605,40",
+      "VAT [%]": "10%",
+      "Gross worth": "80 965,94"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "176 837,91",
+      "VAT": "17 683,79",
+      "Gross worth": "194 521,70"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 176 837,91",
+        "VAT": "$ 17 683,79",
+        "Gross worth": "$ 194 521,70"
+      }
+    }
+  ]
+}

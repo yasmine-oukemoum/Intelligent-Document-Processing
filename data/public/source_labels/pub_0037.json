@@ -1,0 +1,52 @@
+{
+  "Invoice no:": "61669642",
+  "Date of issue:": "11/12/2013",
+  "Seller": {
+    "Name": "Carter Inc",
+    "Address": "7936 Smith Streets, Mariahchester, PA 08114",
+    "Tax Id": "940-76-9247",
+    "IBAN": "GB89DNYK55635059269556"
+  },
+  "Client": {
+    "Name": "Torres, Sutton and Weeks",
+    "Address": "618 Perez Shoals Suite 978, Bradshawton, TN 51301",
+    "Tax Id": "909-87-3064"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Jesus (Hardback or Cased Book)",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "31,96",
+      "Net worth": "127,84",
+      "VAT [%]": "10%",
+      "Gross worth": "140,62"
+    },
+    {
+      "No.": "2.",
+      "Description": "Haida: Their Art and Culture",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "4,89",
+      "Net worth": "9,78",
+      "VAT [%]": "10%",
+      "Gross worth": "10,76"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "137,62",
+      "VAT": "13,76",
+      "Gross worth": "151,38"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 137,62",
+        "VAT": "$ 13,76",
+        "Gross worth": "$ 151,38"
+      }
+    }
+  ]
+}

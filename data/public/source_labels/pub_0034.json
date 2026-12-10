@@ -1,0 +1,52 @@
+{
+  "Invoice no:": "60456703",
+  "Date of issue:": "09/01/2016",
+  "Seller": {
+    "Name": "Hines Ltd",
+    "Address": "88927 Martin Brooks Suite 941, Angelastad, WI 16514",
+    "Tax Id": "970-94-1776",
+    "IBAN": "GB05IPNV34325216718258"
+  },
+  "Client": {
+    "Name": "Brown Ltd",
+    "Address": "Unit 8049 Box 4906, DPO AE 32839",
+    "Tax Id": "991-84-7712"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Nintendo Gameboy Color Console Clear with Box Manual CGB-001 GBC Japan Tested 63",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "120,00",
+      "Net worth": "120,00",
+      "VAT [%]": "10%",
+      "Gross worth": "132,00"
+    },
+    {
+      "No.": "2.",
+      "Description": "Sony PlayStation 3 12 GB Charcoal Black Console (Used)",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "109,99",
+      "Net worth": "219,98",
+      "VAT [%]": "10%",
+      "Gross worth": "241,98"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "339,98",
+      "VAT": "34,00",
+      "Gross worth": "373,98"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 339,98",
+        "VAT": "$ 34,00",
+        "Gross worth": "$ 373,98"
+      }
+    }
+  ]
+}

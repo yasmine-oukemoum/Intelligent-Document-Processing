@@ -1,0 +1,62 @@
+{
+  "Invoice no:": "24342647",
+  "Date of issue:": "05/07/2020",
+  "Seller": {
+    "Name": "Davis, Evans and Cooper",
+    "Address": "475 Daniel Port, Moralesborough, OK 44662",
+    "Tax Id": "933-70-8828",
+    "IBAN": "GB05CPFN10349037207241"
+  },
+  "Client": {
+    "Name": "Stephens-Goodman",
+    "Address": "5197 Rebekah Stravenue Suite 498, New Nicholasland, VA 18645",
+    "Tax Id": "910-72-5904"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "15\"x15\" White Marble Coffee Table Top With 15\" Tall Stand Semi Precious Art Deco",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "575,99",
+      "Net worth": "2 303,96",
+      "VAT [%]": "10%",
+      "Gross worth": "2 534,36"
+    },
+    {
+      "No.": "2.",
+      "Description": "12\" Marble Lapis Inlay Chess Table Top With 2\" Pieces & 15\" Wooden Stand W537",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "444,60",
+      "Net worth": "1 333,80",
+      "VAT [%]": "10%",
+      "Gross worth": "1 467,18"
+    },
+    {
+      "No.": "3.",
+      "Description": "18\"x18\" White Hand Curved Top Coffee Table Inlay Decorative Gift For Her Wedding",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "475,22",
+      "Net worth": "475,22",
+      "VAT [%]": "10%",
+      "Gross worth": "522,74"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "4 112,98",
+      "VAT": "411,30",
+      "Gross worth": "4 524,28"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 4 112,98",
+        "VAT": "$ 411,30",
+        "Gross worth": "$ 4 524,28"
+      }
+    }
+  ]
+}

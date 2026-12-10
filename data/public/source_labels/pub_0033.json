@@ -1,0 +1,42 @@
+{
+  "Invoice no:": "97388190",
+  "Date of issue:": "12/13/2016",
+  "Seller": {
+    "Name": "Cook Ltd",
+    "Address": "2101 Meyer Plaza, North Karen, LA 39773",
+    "Tax Id": "912-83-9339",
+    "IBAN": "GB36VWDA36824721563097"
+  },
+  "Client": {
+    "Name": "Pierce Inc",
+    "Address": "461 Matthew Via Apt. 391, Lake Troyview, MA 07142",
+    "Tax Id": "986-76-0381"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Dell Optiplex 760 Windows 10 Professional Desktop Computer 4GB 160GB DVD",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "99,95",
+      "Net worth": "299,85",
+      "VAT [%]": "10%",
+      "Gross worth": "329,84"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "299,85",
+      "VAT": "29,99",
+      "Gross worth": "329,84"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 299,85",
+        "VAT": "$ 29,99",
+        "Gross worth": "$ 329,84"
+      }
+    }
+  ]
+}

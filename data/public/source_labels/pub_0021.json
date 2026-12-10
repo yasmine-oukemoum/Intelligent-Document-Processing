@@ -1,0 +1,82 @@
+{
+  "Invoice no:": "96430839",
+  "Date of issue:": "01/13/2019",
+  "Seller": {
+    "Name": "Bennett, Chavez and Vazquez",
+    "Address": "Unit 8361 Box 7078, DPO AE 69202",
+    "Tax Id": "971-80-5191",
+    "IBAN": "GB90RYME18980824175499"
+  },
+  "Client": {
+    "Name": "Alexander-Petersen",
+    "Address": "647 Joyce Ville, Waltonfort, IA 57670",
+    "Tax Id": "934-91-7455"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Dell Optiplex 990 MT Computer PC Quad Core i7 3.4GHz 16GB 2TB HD Windows 10 Pro",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "269,95",
+      "Net worth": "1 079,80",
+      "VAT [%]": "10%",
+      "Gross worth": "1 187,78"
+    },
+    {
+      "No.": "2.",
+      "Description": "Open Box: Dell XPS 8930 Desktop Computer Intel Core i7 8GB RAM 1TB HDD Black - 8",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "718,11",
+      "Net worth": "718,11",
+      "VAT [%]": "10%",
+      "Gross worth": "789,92"
+    },
+    {
+      "No.": "3.",
+      "Description": "Dell 9020 i5-4570 | 16GB | 2TB | SSD Windows 10 Pro Desktop Computer PC WiFi DVD",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "349,95",
+      "Net worth": "1 749,75",
+      "VAT [%]": "10%",
+      "Gross worth": "1 924,73"
+    },
+    {
+      "No.": "4.",
+      "Description": "Dell Optiplex 7040 SFF PC Computer Intel Core i5-6500 3.2GHz 4GB RAM 500GB HDD",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "99,99",
+      "Net worth": "399,96",
+      "VAT [%]": "10%",
+      "Gross worth": "439,96"
+    },
+    {
+      "No.": "5.",
+      "Description": "HP Desktop Computer PC □ Core i5 16GB 2TB HD 256GB SSD 22\" LCD □ Windows 10",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "139,95",
+      "Net worth": "559,80",
+      "VAT [%]": "10%",
+      "Gross worth": "615,78"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "4 507,42",
+      "VAT": "450,74",
+      "Gross worth": "4 958,16"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 4 507,42",
+        "VAT": "$ 450,74",
+        "Gross worth": "$ 4 958,16"
+      }
+    }
+  ]
+}

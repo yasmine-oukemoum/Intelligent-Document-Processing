@@ -1,0 +1,52 @@
+{
+  "Invoice no:": "37107781",
+  "Date of issue:": "07/29/2012",
+  "Seller": {
+    "Name": "Williamson-Hernandez",
+    "Address": "68869 Jones Port Suite 113, Parksstad, NM 27564",
+    "Tax Id": "946-73-8252",
+    "IBAN": "GB30TGFD70872253743837"
+  },
+  "Client": {
+    "Name": "Lee-Burnett",
+    "Address": "20130 Jessica Track Apt. 223, Weberhaven, CO 86898",
+    "Tax Id": "994-84-0379"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "CLEARANCE!!! Fast HP Desktop Computer PC Core 2 Duo WINDOWS 10 + LCD + KB + MS",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "89,99",
+      "Net worth": "269,97",
+      "VAT [%]": "10%",
+      "Gross worth": "296,97"
+    },
+    {
+      "No.": "2.",
+      "Description": "GAMING PC Desktop Computer RGB BUNDLE Intel CORE i7 16GB RAM Nvidia GTX 1650 1TB",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "569,99",
+      "Net worth": "2 279,96",
+      "VAT [%]": "10%",
+      "Gross worth": "2 507,96"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "2 549,93",
+      "VAT": "254,99",
+      "Gross worth": "2 804,92"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 2 549,93",
+        "VAT": "$ 254,99",
+        "Gross worth": "$ 2 804,92"
+      }
+    }
+  ]
+}

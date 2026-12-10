@@ -1,0 +1,92 @@
+{
+  "Invoice no:": "46506594",
+  "Date of issue:": "03/12/2012",
+  "Seller": {
+    "Name": "Porter-Perkins",
+    "Address": "88652 James Loaf, East Alyssamouth, KS 81684",
+    "Tax Id": "929-76-1260",
+    "IBAN": "GB49GJRS28729607733931"
+  },
+  "Client": {
+    "Name": "Castaneda LLC",
+    "Address": "19558 Fry Causeway, East Chelseytown, MD 95490",
+    "Tax Id": "940-86-9734"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Nintendo 3DS Handheld Console Purple",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "98,99",
+      "Net worth": "494,95",
+      "VAT [%]": "10%",
+      "Gross worth": "544,45"
+    },
+    {
+      "No.": "2.",
+      "Description": "PocketGo Bittboy v2 White Retro Video Game Portable Console - 3.5 IPS display",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "39,00",
+      "Net worth": "156,00",
+      "VAT [%]": "10%",
+      "Gross worth": "171,60"
+    },
+    {
+      "No.": "3.",
+      "Description": "Sony PlayStation 3 Slim 120GB Black Console",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "99,99",
+      "Net worth": "399,96",
+      "VAT [%]": "10%",
+      "Gross worth": "439,96"
+    },
+    {
+      "No.": "4.",
+      "Description": "Microsoft Xbox 360 - White - Console, Power Supply, AV Cables *Tested, Working*",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "39,95",
+      "Net worth": "39,95",
+      "VAT [%]": "10%",
+      "Gross worth": "43,95"
+    },
+    {
+      "No.": "5.",
+      "Description": "SONY Playstation2 Console SCPH-39000 \" Aqua Color \" / TESTED 11181",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "45,00",
+      "Net worth": "45,00",
+      "VAT [%]": "10%",
+      "Gross worth": "49,50"
+    },
+    {
+      "No.": "6.",
+      "Description": "Nintendo 64 Console \"Perfect\" + Lot Games \"6 Games\"",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "200,00",
+      "Net worth": "200,00",
+      "VAT [%]": "10%",
+      "Gross worth": "220,00"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "1 335,86",
+      "VAT": "133,59",
+      "Gross worth": "1 469,45"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 1 335,86",
+        "VAT": "$ 133,59",
+        "Gross worth": "$ 1 469,45"
+      }
+    }
+  ]
+}

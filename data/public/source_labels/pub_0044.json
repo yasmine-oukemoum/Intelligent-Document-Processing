@@ -1,0 +1,42 @@
+{
+  "Invoice no:": "12323459",
+  "Date of issue:": "08/04/2013",
+  "Seller": {
+    "Name": "Wright, Gonzalez and Gomez",
+    "Address": "45164 Day Village Apt. 954, Simmonsstad, NM 14711",
+    "Tax Id": "902-87-8627",
+    "IBAN": "GB33EMHE63462278604328"
+  },
+  "Client": {
+    "Name": "Moore-Scott",
+    "Address": "381 Denise Ridges, Port Ericport, WY 05623",
+    "Tax Id": "960-94-6747"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Zara Yellow Shift Dress XS",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "24,75",
+      "Net worth": "74,25",
+      "VAT [%]": "10%",
+      "Gross worth": "81,68"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "74,25",
+      "VAT": "7,43",
+      "Gross worth": "81,68"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 74,25",
+        "VAT": "$ 7,43",
+        "Gross worth": "$ 81,68"
+      }
+    }
+  ]
+}

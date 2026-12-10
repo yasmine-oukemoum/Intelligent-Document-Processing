@@ -1,0 +1,92 @@
+{
+  "Invoice no:": "36187296",
+  "Date of issue:": "01/05/2017",
+  "Seller": {
+    "Name": "Lopez, Murray and Johnston",
+    "Address": "62820 White Glen, Emilyshire, IN 44602",
+    "Tax Id": "951-73-0229",
+    "IBAN": "GB48OUAZ93098629612648"
+  },
+  "Client": {
+    "Name": "White Ltd",
+    "Address": "58435 Kline Wall, Port Stacey, NM 41817",
+    "Tax Id": "966-84-8472"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Nike Kids KD Trey 5 / Nike Black Size 4.5aY",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "22,00",
+      "Net worth": "110,00",
+      "VAT [%]": "10%",
+      "Gross worth": "121,00"
+    },
+    {
+      "No.": "2.",
+      "Description": "Lego Star Wars Minifigures Stormtrooper Darth Vader Yoda Obi Van Mandalorian New",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "2,98",
+      "Net worth": "2,98",
+      "VAT [%]": "10%",
+      "Gross worth": "3,28"
+    },
+    {
+      "No.": "3.",
+      "Description": "Nike Air Jordan 1 Mid Obsidian 640735-174 Toddler Kids Children Size 8C Blue",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "24,99",
+      "Net worth": "124,95",
+      "VAT [%]": "10%",
+      "Gross worth": "137,44"
+    },
+    {
+      "No.": "4.",
+      "Description": "Oomphies Boys Ankle Boots Shoes Gray Green Kids Size 2 EUC",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "11,99",
+      "Net worth": "47,96",
+      "VAT [%]": "10%",
+      "Gross worth": "52,76"
+    },
+    {
+      "No.": "5.",
+      "Description": "Jordan 10 Retro Fusion Red Size 6Y",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "60,00",
+      "Net worth": "180,00",
+      "VAT [%]": "10%",
+      "Gross worth": "198,00"
+    },
+    {
+      "No.": "6.",
+      "Description": "Jordan Hydro 2 (TD)-Child Size 10c",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "5,75",
+      "Net worth": "5,75",
+      "VAT [%]": "10%",
+      "Gross worth": "6,33"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "471,64",
+      "VAT": "47,16",
+      "Gross worth": "518,80"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 471,64",
+        "VAT": "$ 47,16",
+        "Gross worth": "$ 518,80"
+      }
+    }
+  ]
+}

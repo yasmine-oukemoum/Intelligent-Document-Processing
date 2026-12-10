@@ -1,0 +1,82 @@
+{
+  "Invoice no:": "15001300",
+  "Date of issue:": "02/18/2014",
+  "Seller": {
+    "Name": "Kerr, Ryan and Gomez",
+    "Address": "8069 Nicholas Greens, Lake Vincentbury, RI 06574",
+    "Tax Id": "929-82-4759",
+    "IBAN": "GB32MKCO74382010852522"
+  },
+  "Client": {
+    "Name": "Mason Ltd",
+    "Address": "8053 Friedman Burg, Patrickfort, FL 71567",
+    "Tax Id": "991-91-7229"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "100Pcs Wall Stickers Home Decor Glow In The Dark Star sticker Decal Kids room",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "1,70",
+      "Net worth": "1,70",
+      "VAT [%]": "10%",
+      "Gross worth": "1,87"
+    },
+    {
+      "No.": "2.",
+      "Description": "PUMA Boys Kids Athletic Shoes Flats Plimsouls Gray Black Denim size 12C",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "19,00",
+      "Net worth": "57,00",
+      "VAT [%]": "10%",
+      "Gross worth": "62,70"
+    },
+    {
+      "No.": "3.",
+      "Description": "Joma Youth Boys Gol 205 Piso Multitaco Soccer Cleats 2.5 White Blue Yellow NEW",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "19,99",
+      "Net worth": "99,95",
+      "VAT [%]": "10%",
+      "Gross worth": "109,94"
+    },
+    {
+      "No.": "4.",
+      "Description": "Fila Boys Skele-Toes Bay RNR 3 Black Running Shoes 11 Medium (D) Little Kid 9953",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "10,25",
+      "Net worth": "30,75",
+      "VAT [%]": "10%",
+      "Gross worth": "33,83"
+    },
+    {
+      "No.": "5.",
+      "Description": "Kid Connection Kids Winter Waterproof Boots Size 5 Cozy & Warm Slipn On Booties",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "21,59",
+      "Net worth": "107,95",
+      "VAT [%]": "10%",
+      "Gross worth": "118,75"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "297,35",
+      "VAT": "29,73",
+      "Gross worth": "327,08"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 297,35",
+        "VAT": "$ 29,73",
+        "Gross worth": "$ 327,08"
+      }
+    }
+  ]
+}

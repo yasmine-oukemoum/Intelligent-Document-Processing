@@ -1,0 +1,82 @@
+{
+  "Invoice no:": "94786467",
+  "Date of issue:": "11/19/2013",
+  "Seller": {
+    "Name": "Campbell-Thomas",
+    "Address": "271 Christopher Causeway Suite 074, Andersonview, TN 18773",
+    "Tax Id": "936-70-6673",
+    "IBAN": "GB18QZIH77960348255932"
+  },
+  "Client": {
+    "Name": "Gordon PLC",
+    "Address": "77704 Casey Junction Suite 173, South Jacquelinefort, OK 29297",
+    "Tax Id": "919-88-4424"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "36 Inches Marble Office Table Top with Multi Gemstones Work Dinning Table Top",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "1 683,75",
+      "Net worth": "1 683,75",
+      "VAT [%]": "10%",
+      "Gross worth": "1 852,13"
+    },
+    {
+      "No.": "2.",
+      "Description": "25 Inches Black Marble Center Table Top with Multi Stones Coffee Table for Home",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "731,25",
+      "Net worth": "1 462,50",
+      "VAT [%]": "10%",
+      "Gross worth": "1 608,75"
+    },
+    {
+      "No.": "3.",
+      "Description": "SOFA SET",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "250,00",
+      "Net worth": "1 000,00",
+      "VAT [%]": "10%",
+      "Gross worth": "1 100,00"
+    },
+    {
+      "No.": "4.",
+      "Description": "15 Inches Marble Bed Side Table Top Stone Coffee Table with Royal Inlay Work",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "246,50",
+      "Net worth": "986,00",
+      "VAT [%]": "10%",
+      "Gross worth": "1 084,60"
+    },
+    {
+      "No.": "5.",
+      "Description": "26\"x26\" Black Marble Round Top Table Grapes Art Inlay Floral Christmas Gift Deco",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "1 288,00",
+      "Net worth": "2 576,00",
+      "VAT [%]": "10%",
+      "Gross worth": "2 833,60"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "7 708,25",
+      "VAT": "770,83",
+      "Gross worth": "8 479,08"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 7 708,25",
+        "VAT": "$ 770,83",
+        "Gross worth": "$ 8 479,08"
+      }
+    }
+  ]
+}

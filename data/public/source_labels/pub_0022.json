@@ -1,0 +1,82 @@
+{
+  "Invoice no:": "37877758",
+  "Date of issue:": "07/02/2014",
+  "Seller": {
+    "Name": "Holmes-Whitney",
+    "Address": "PSC 4815, Box 7683, APO AE 56344",
+    "Tax Id": "945-75-6162",
+    "IBAN": "GB81XDRW19367191324873"
+  },
+  "Client": {
+    "Name": "Jordan, Jones and Rodriguez",
+    "Address": "372 John Tunnel, Patelport, SC 86533",
+    "Tax Id": "953-92-4049"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "12\"x18\" White Marble Coffee Top Table Lapis Inlay Pietradura Floral Art Decor",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "396,55",
+      "Net worth": "1 586,20",
+      "VAT [%]": "10%",
+      "Gross worth": "1 744,82"
+    },
+    {
+      "No.": "2.",
+      "Description": "24\"x24\" Top Marble White Table Carnelian Marquetry Interior Thanksgiving Gift",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "2 000,00",
+      "Net worth": "10 000,00",
+      "VAT [%]": "10%",
+      "Gross worth": "11 000,00"
+    },
+    {
+      "No.": "3.",
+      "Description": "24\"x24\" Marble Black Top Coffee Table Inlaid Floral Art Christmas Gift Home Deco",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "1 150,00",
+      "Net worth": "3 450,00",
+      "VAT [%]": "10%",
+      "Gross worth": "3 795,00"
+    },
+    {
+      "No.": "4.",
+      "Description": "48 Inches Marble Coffee Table Top Inlay with Yellow Stone Art Dinette Table Top",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "3 400,00",
+      "Net worth": "3 400,00",
+      "VAT [%]": "10%",
+      "Gross worth": "3 740,00"
+    },
+    {
+      "No.": "5.",
+      "Description": "7'x4' Blue Random Marble Dining Hallway Table Top Lapis Lazuli Inlay Decor E947A",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "8 194,09",
+      "Net worth": "24 582,27",
+      "VAT [%]": "10%",
+      "Gross worth": "27 040,50"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "43 018,47",
+      "VAT": "4 301,85",
+      "Gross worth": "47 320,32"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 43 018,47",
+        "VAT": "$ 4 301,85",
+        "Gross worth": "$ 47 320,32"
+      }
+    }
+  ]
+}

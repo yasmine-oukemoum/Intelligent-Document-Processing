@@ -1,0 +1,82 @@
+{
+  "Invoice no:": "44456646",
+  "Date of issue:": "03/21/2015",
+  "Seller": {
+    "Name": "Austin and Sons",
+    "Address": "9090 Thomas Route Apt. 293, Johnsonburgh, IA 81799",
+    "Tax Id": "916-98-8677",
+    "IBAN": "GB48PIBU37974446029688"
+  },
+  "Client": {
+    "Name": "Delacruz, Hinton and Mckinney",
+    "Address": "3867 Annette Tunnel, North Codybury, FL 61678",
+    "Tax Id": "940-84-8016"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "crewcuts shoes",
+      "Qty": "4,00",
+      "UM": "each",
+      "Net price": "12,00",
+      "Net worth": "48,00",
+      "VAT [%]": "10%",
+      "Gross worth": "52,80"
+    },
+    {
+      "No.": "2.",
+      "Description": "nickelodeon TMNT Teenage Mutant Ninja Turtles D L M R 6in Action Figure Kids Toy",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "42,98",
+      "Net worth": "85,96",
+      "VAT [%]": "10%",
+      "Gross worth": "94,56"
+    },
+    {
+      "No.": "3.",
+      "Description": "Lands' End Kids Boys Snow Winter Boots Size 5 Blue Warm Zip Up Easy On Easy Off",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "9,50",
+      "Net worth": "28,50",
+      "VAT [%]": "10%",
+      "Gross worth": "31,35"
+    },
+    {
+      "No.": "4.",
+      "Description": "Under Armour KIDS' LOCKDOWN 4 BASKETBALL Black/Red/White Youth Sneakers: Sz 12k",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "19,99",
+      "Net worth": "99,95",
+      "VAT [%]": "10%",
+      "Gross worth": "109,94"
+    },
+    {
+      "No.": "5.",
+      "Description": "SEVENTEEN Semicolon Special Album [Photocard / Digi Pack Cover / Mini Card]",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "4,99",
+      "Net worth": "24,95",
+      "VAT [%]": "10%",
+      "Gross worth": "27,45"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "287,36",
+      "VAT": "28,74",
+      "Gross worth": "316,10"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 287,36",
+        "VAT": "$ 28,74",
+        "Gross worth": "$ 316,10"
+      }
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "Invoice no:": "74589240",
+  "Date of issue:": "12/08/2013",
+  "Seller": {
+    "Name": "Hall-Boyd",
+    "Address": "8719 Reed Street Apt. 120\nEast Michelleborough, KY 93895",
+    "Tax Id": "977-76-9492",
+    "IBAN": "GB51FSWB55572342266497"
+  },
+  "Client": {
+    "Name": "Haas and Sons",
+    "Address": "65628 Brittany Dale\nWalterschester, LA 26239",
+    "Tax Id": "981-73-4585"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "3D Printed Mat Vortex Illusion Living room Rug Carpet Floors Doors Round Mat",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "11,63",
+      "Net worth": "34,89",
+      "VAT [%]": "10%",
+      "Gross worth": "38,38"
+    },
+    {
+      "No.": "2.",
+      "Description": "New Golden Brown Oriental Rug 4X6 Oushak Chobi Floral Hand-Knotted Foyer Carpet",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "232,65",
+      "Net worth": "1 163,25",
+      "VAT [%]": "10%",
+      "Gross worth": "1 279,58"
+    },
+    {
+      "No.": "3.",
+      "Description": "YILONG 5.5'x8' Handknotted Silk Area Rugs Home Decor Classic Blue Carpet 0790",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "10 560,00",
+      "Net worth": "10 560,00",
+      "VAT [%]": "10%",
+      "Gross worth": "11 616,00"
+    },
+    {
+      "No.": "4.",
+      "Description": "Pretty Woman Small Large Long Floor Carpet Area Rugs Various Size Soft Rug",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "36,30",
+      "Net worth": "36,30",
+      "VAT [%]": "10%",
+      "Gross worth": "39,93"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "11 794,44",
+      "VAT": "1 179,44",
+      "Gross worth": "12 973,88"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 11 794,44",
+        "VAT": "$ 1 179,44",
+        "Gross worth": "$ 12 973,88"
+      }
+    }
+  ]
+}

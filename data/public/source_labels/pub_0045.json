@@ -1,0 +1,42 @@
+{
+  "Invoice no:": "34967709",
+  "Date of issue:": "01/16/2018",
+  "Seller": {
+    "Name": "Burns, King and Serrano",
+    "Address": "75240 Munoz Bypass Suite 960, East Tylerton, WA 04004",
+    "Tax Id": "913-91-8891",
+    "IBAN": "GB47XEBQ87721203651804"
+  },
+  "Client": {
+    "Name": "Bryant-Wall",
+    "Address": "21372 Nelson Fork Suite 152, North Pamela, OK 82764",
+    "Tax Id": "995-75-2976"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Nintendo 64 console complete in box with extra controller",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "249,99",
+      "Net worth": "499,98",
+      "VAT [%]": "10%",
+      "Gross worth": "549,98"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "499,98",
+      "VAT": "50,00",
+      "Gross worth": "549,98"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 499,98",
+        "VAT": "$ 50,00",
+        "Gross worth": "$ 549,98"
+      }
+    }
+  ]
+}

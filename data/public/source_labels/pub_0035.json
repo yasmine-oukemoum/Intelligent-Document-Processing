@@ -1,0 +1,102 @@
+{
+  "Invoice no:": "78605417",
+  "Date of issue:": "08/07/2017",
+  "Seller": {
+    "Name": "Campos LLC",
+    "Address": "15809 Christina Cove Apt. 190, Danielmouth, OR 11509",
+    "Tax Id": "909-73-7194",
+    "IBAN": "GB17WVTT56005535188252"
+  },
+  "Client": {
+    "Name": "Wilson-Hernandez",
+    "Address": "5998 Stephen Squares, Maryville, OH 19487",
+    "Tax Id": "940-87-7017"
+  },
+  "ITEMS": [
+    {
+      "No.": "1.",
+      "Description": "Nike Pre School Kids Size 12C Jordan Jumpman Team II (PS) AQ2797-300",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "59,99",
+      "Net worth": "179,97",
+      "VAT [%]": "10%",
+      "Gross worth": "197,97"
+    },
+    {
+      "No.": "2.",
+      "Description": "Nike Air Force 1 Low 314192-117 Triple White Youth Boys Size 5Y",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "54,95",
+      "Net worth": "164,85",
+      "VAT [%]": "10%",
+      "Gross worth": "181,34"
+    },
+    {
+      "No.": "3.",
+      "Description": "Adult Girl Version Hermione Granger Cosplay Costume Gryffindor Kid size In Stock",
+      "Qty": "2,00",
+      "UM": "each",
+      "Net price": "64,16",
+      "Net worth": "128,32",
+      "VAT [%]": "10%",
+      "Gross worth": "141,15"
+    },
+    {
+      "No.": "4.",
+      "Description": "Adidas Baseball Youth Cleats Spikes Kids Shoes Black White Size 12K",
+      "Qty": "3,00",
+      "UM": "each",
+      "Net price": "11,99",
+      "Net worth": "35,97",
+      "VAT [%]": "10%",
+      "Gross worth": "39,57"
+    },
+    {
+      "No.": "5.",
+      "Description": "Harry Potter Hogwarts Adult Child Robe Cloak Halloween COS Costumes Party Xmas.",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "17,48",
+      "Net worth": "87,40",
+      "VAT [%]": "10%",
+      "Gross worth": "96,14"
+    },
+    {
+      "No.": "6.",
+      "Description": "Sperry Infant Size 6 Boat Shoes",
+      "Qty": "5,00",
+      "UM": "each",
+      "Net price": "0,99",
+      "Net worth": "4,95",
+      "VAT [%]": "10%",
+      "Gross worth": "5,45"
+    },
+    {
+      "No.": "7.",
+      "Description": "DC Kids Pixie 3 Sneaker (Toddler/Little Kid/Big Kid) Color WHITE/BATTLESHIP",
+      "Qty": "1,00",
+      "UM": "each",
+      "Net price": "55,00",
+      "Net worth": "55,00",
+      "VAT [%]": "10%",
+      "Gross worth": "60,50"
+    }
+  ],
+  "SUMMARY": [
+    {
+      "VAT [%]": "10%",
+      "Net worth": "656,46",
+      "VAT": "65,65",
+      "Gross worth": "722,11"
+    },
+    {
+      "Total": {
+        "Net worth": "$ 656,46",
+        "VAT": "$ 65,65",
+        "Gross worth": "$ 722,11"
+      }
+    }
+  ]
+}
